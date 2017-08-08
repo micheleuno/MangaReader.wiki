@@ -13,4 +13,6 @@ Functionalities:
 What not to expect:    
 -Tidy, commented and efficient code.
 
-Disclaimer: This is my first ever apliccation in C# and Visual Studio. I'm not a native english speaker.
+Disclaimer:   
+This is my first ever apliccation in C# and Visual Studio.   
+ I'm not a native english speaker.   
