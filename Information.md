@@ -1,7 +1,15 @@
 I have no idea what i'm doing but whatever (i doubt anyone will read this) This is an UWP (Universar Windows Platform) application that lets you add a manga or comic (previously downloaded with something like Free Manga Downloader) and read comfortably in your PC or windows-based tablet.
 
-Functionalities: -Add multiple Mangas. -Continue from previously read episode. -Fullscreen mode. -Change reading direction. -Ok performance on Atom-Based devices. -Probable Bug and crashes.
+Functionalities:     
+-Add multiple Mangas.     
+-Continue from previously read episode.      
+-Fullscreen mode.    
+-Change reading direction.    
+-Double click to zoom in and out.   
+-Ok performance on Atom-Based devices.    
+-Probable Bug and crashes.
 
-What not to expect: -Tidy, commented and efficient code.
+What not to expect:    
+-Tidy, commented and efficient code.
 
 Disclaimer: This is my first ever apliccation in C# and Visual Studio. I'm not a native english speaker.
