@@ -8,7 +8,7 @@ What to expect:
 -Change reading direction.    
 -Double click to zoom in and out.   
 -Some reading statistics.  
--Usable UI.
+-Usable UI.  
 -Decent performance on Atom-Based devices.    
 -Probable Bug and crashes.
 
