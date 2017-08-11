@@ -11,6 +11,7 @@ What to expect:
 -Usable UI.  
 -Decent performance on Atom-Based devices.    
 -Probable Bug and crashes.
+-Kinda excesive ram usage.  
 
 What not to expect:    
 -Tidy, commented and efficient code.
