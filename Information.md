@@ -3,11 +3,11 @@ This is an UWP (Universar Windows Platform) application that lets you add a mang
 
 What to expect:      
 -Add multiple Mangas.     
--Continue from previously read episode.      
+-Continue from previously read episode and page.      
 -Fullscreen mode.    
--Change reading direction.    
+-Change reading direction (Left to Right or Right to Left).      
 -Double click to zoom in and out.   
--Some reading statistics.  
+-Some reading statistics (Number of pages, episodes and mangas finished, and time spent reading).   
 -Usable UI.  
 -Decent performance on Atom-Based devices.    
 -Probable Bug and crashes.
@@ -18,4 +18,4 @@ What not to expect:
 
 Disclaimers:   
 This is my first ever apliccation in C# and Visual Studio.   
- I'm not a native english speaker.   
+I'm not a native english speaker.   
